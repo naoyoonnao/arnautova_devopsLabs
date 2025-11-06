@@ -1,0 +1,1 @@
+aws ec2 run-instances --image-id ami-001db41e42e1ff69f --count 1 --instance-type t3.micro --key-name aws-devops-key --security-group-ids sg-0bb1c6e7e6937b5f3 --subnet-id subnet-095f467f1d20858ac --user-data file://utilities-setup.sh
